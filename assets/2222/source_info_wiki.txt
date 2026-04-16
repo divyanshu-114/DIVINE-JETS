@@ -1,0 +1,264 @@
+== Source Information ==
+
+These frames were extracted from [[File:Smooth_morph_transition_202604160104.mp4]] using [https://videotojpg.com videotojpg.com].
+
+=== Suggested {{Information}} template ===
+
+<nowiki>
+{{Information
+|description=Frame extracted from [[File:Smooth_morph_transition_202604160104.mp4]]
+|source={{Extracted from|Smooth_morph_transition_202604160104.mp4}}
+|date={{According to Exif data}}
+|author=
+|permission=
+|other versions=
+}}
+</nowiki>
+
+=== Extracted frames ===
+
+* [[File:img_00001.jpg]] - frame at 0s
+* [[File:img_00002.jpg]] - frame at 0s67ms
+* [[File:img_00003.jpg]] - frame at 0s133ms
+* [[File:img_00004.jpg]] - frame at 0s200ms
+* [[File:img_00005.jpg]] - frame at 0s267ms
+* [[File:img_00006.jpg]] - frame at 0s333ms
+* [[File:img_00007.jpg]] - frame at 0s400ms
+* [[File:img_00008.jpg]] - frame at 0s467ms
+* [[File:img_00009.jpg]] - frame at 0s533ms
+* [[File:img_00010.jpg]] - frame at 0s600ms
+* [[File:img_00011.jpg]] - frame at 0s667ms
+* [[File:img_00012.jpg]] - frame at 0s733ms
+* [[File:img_00013.jpg]] - frame at 0s800ms
+* [[File:img_00014.jpg]] - frame at 0s867ms
+* [[File:img_00015.jpg]] - frame at 0s933ms
+* [[File:img_00016.jpg]] - frame at 1s
+* [[File:img_00017.jpg]] - frame at 1s67ms
+* [[File:img_00018.jpg]] - frame at 1s133ms
+* [[File:img_00019.jpg]] - frame at 1s200ms
+* [[File:img_00020.jpg]] - frame at 1s267ms
+* [[File:img_00021.jpg]] - frame at 1s333ms
+* [[File:img_00022.jpg]] - frame at 1s400ms
+* [[File:img_00023.jpg]] - frame at 1s467ms
+* [[File:img_00024.jpg]] - frame at 1s533ms
+* [[File:img_00025.jpg]] - frame at 1s600ms
+* [[File:img_00026.jpg]] - frame at 1s667ms
+* [[File:img_00027.jpg]] - frame at 1s733ms
+* [[File:img_00028.jpg]] - frame at 1s800ms
+* [[File:img_00029.jpg]] - frame at 1s867ms
+* [[File:img_00030.jpg]] - frame at 1s933ms
+* [[File:img_00031.jpg]] - frame at 2s
+* [[File:img_00032.jpg]] - frame at 2s67ms
+* [[File:img_00033.jpg]] - frame at 2s133ms
+* [[File:img_00034.jpg]] - frame at 2s200ms
+* [[File:img_00035.jpg]] - frame at 2s267ms
+* [[File:img_00036.jpg]] - frame at 2s333ms
+* [[File:img_00037.jpg]] - frame at 2s400ms
+* [[File:img_00038.jpg]] - frame at 2s467ms
+* [[File:img_00039.jpg]] - frame at 2s533ms
+* [[File:img_00040.jpg]] - frame at 2s600ms
+* [[File:img_00041.jpg]] - frame at 2s667ms
+* [[File:img_00042.jpg]] - frame at 2s733ms
+* [[File:img_00043.jpg]] - frame at 2s800ms
+* [[File:img_00044.jpg]] - frame at 2s867ms
+* [[File:img_00045.jpg]] - frame at 2s933ms
+* [[File:img_00046.jpg]] - frame at 3s
+* [[File:img_00047.jpg]] - frame at 3s67ms
+* [[File:img_00048.jpg]] - frame at 3s133ms
+* [[File:img_00049.jpg]] - frame at 3s200ms
+* [[File:img_00050.jpg]] - frame at 3s267ms
+* [[File:img_00051.jpg]] - frame at 3s333ms
+* [[File:img_00052.jpg]] - frame at 3s400ms
+* [[File:img_00053.jpg]] - frame at 3s467ms
+* [[File:img_00054.jpg]] - frame at 3s533ms
+* [[File:img_00055.jpg]] - frame at 3s600ms
+* [[File:img_00056.jpg]] - frame at 3s667ms
+* [[File:img_00057.jpg]] - frame at 3s733ms
+* [[File:img_00058.jpg]] - frame at 3s800ms
+* [[File:img_00059.jpg]] - frame at 3s867ms
+* [[File:img_00060.jpg]] - frame at 3s933ms
+* [[File:img_00061.jpg]] - frame at 4s
+* [[File:img_00062.jpg]] - frame at 4s67ms
+* [[File:img_00063.jpg]] - frame at 4s133ms
+* [[File:img_00064.jpg]] - frame at 4s200ms
+* [[File:img_00065.jpg]] - frame at 4s267ms
+* [[File:img_00066.jpg]] - frame at 4s333ms
+* [[File:img_00067.jpg]] - frame at 4s400ms
+* [[File:img_00068.jpg]] - frame at 4s467ms
+* [[File:img_00069.jpg]] - frame at 4s533ms
+* [[File:img_00070.jpg]] - frame at 4s600ms
+* [[File:img_00071.jpg]] - frame at 4s667ms
+* [[File:img_00072.jpg]] - frame at 4s733ms
+* [[File:img_00073.jpg]] - frame at 4s800ms
+* [[File:img_00074.jpg]] - frame at 4s867ms
+* [[File:img_00075.jpg]] - frame at 4s933ms
+* [[File:img_00076.jpg]] - frame at 5s
+* [[File:img_00077.jpg]] - frame at 5s67ms
+* [[File:img_00078.jpg]] - frame at 5s133ms
+* [[File:img_00079.jpg]] - frame at 5s200ms
+* [[File:img_00080.jpg]] - frame at 5s267ms
+* [[File:img_00081.jpg]] - frame at 5s333ms
+* [[File:img_00082.jpg]] - frame at 5s400ms
+* [[File:img_00083.jpg]] - frame at 5s467ms
+* [[File:img_00084.jpg]] - frame at 5s533ms
+* [[File:img_00085.jpg]] - frame at 5s600ms
+* [[File:img_00086.jpg]] - frame at 5s667ms
+* [[File:img_00087.jpg]] - frame at 5s733ms
+* [[File:img_00088.jpg]] - frame at 5s800ms
+* [[File:img_00089.jpg]] - frame at 5s867ms
+* [[File:img_00090.jpg]] - frame at 5s933ms
+* [[File:img_00091.jpg]] - frame at 6s
+* [[File:img_00092.jpg]] - frame at 6s67ms
+* [[File:img_00093.jpg]] - frame at 6s133ms
+* [[File:img_00094.jpg]] - frame at 6s200ms
+* [[File:img_00095.jpg]] - frame at 6s267ms
+* [[File:img_00096.jpg]] - frame at 6s333ms
+* [[File:img_00097.jpg]] - frame at 6s400ms
+* [[File:img_00098.jpg]] - frame at 6s467ms
+* [[File:img_00099.jpg]] - frame at 6s533ms
+* [[File:img_00100.jpg]] - frame at 6s600ms
+* [[File:img_00101.jpg]] - frame at 6s667ms
+* [[File:img_00102.jpg]] - frame at 6s733ms
+* [[File:img_00103.jpg]] - frame at 6s800ms
+* [[File:img_00104.jpg]] - frame at 6s867ms
+* [[File:img_00105.jpg]] - frame at 6s933ms
+* [[File:img_00106.jpg]] - frame at 7s
+* [[File:img_00107.jpg]] - frame at 7s67ms
+* [[File:img_00108.jpg]] - frame at 7s133ms
+* [[File:img_00109.jpg]] - frame at 7s200ms
+* [[File:img_00110.jpg]] - frame at 7s267ms
+* [[File:img_00111.jpg]] - frame at 7s333ms
+* [[File:img_00112.jpg]] - frame at 7s400ms
+* [[File:img_00113.jpg]] - frame at 7s467ms
+* [[File:img_00114.jpg]] - frame at 7s533ms
+* [[File:img_00115.jpg]] - frame at 7s600ms
+* [[File:img_00116.jpg]] - frame at 7s667ms
+* [[File:img_00117.jpg]] - frame at 7s733ms
+* [[File:img_00118.jpg]] - frame at 7s800ms
+* [[File:img_00119.jpg]] - frame at 7s867ms
+* [[File:img_00120.jpg]] - frame at 7s933ms
+* [[File:img_00121.jpg]] - frame at 8s
+
+=== Copy-paste source lines ===
+
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 0s]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 0s67ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 0s133ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 0s200ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 0s267ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 0s333ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 0s400ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 0s467ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 0s533ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 0s600ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 0s667ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 0s733ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 0s800ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 0s867ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 0s933ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 1s]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 1s67ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 1s133ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 1s200ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 1s267ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 1s333ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 1s400ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 1s467ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 1s533ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 1s600ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 1s667ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 1s733ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 1s800ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 1s867ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 1s933ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 2s]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 2s67ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 2s133ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 2s200ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 2s267ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 2s333ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 2s400ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 2s467ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 2s533ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 2s600ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 2s667ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 2s733ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 2s800ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 2s867ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 2s933ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 3s]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 3s67ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 3s133ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 3s200ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 3s267ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 3s333ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 3s400ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 3s467ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 3s533ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 3s600ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 3s667ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 3s733ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 3s800ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 3s867ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 3s933ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 4s]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 4s67ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 4s133ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 4s200ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 4s267ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 4s333ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 4s400ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 4s467ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 4s533ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 4s600ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 4s667ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 4s733ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 4s800ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 4s867ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 4s933ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 5s]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 5s67ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 5s133ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 5s200ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 5s267ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 5s333ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 5s400ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 5s467ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 5s533ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 5s600ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 5s667ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 5s733ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 5s800ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 5s867ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 5s933ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 6s]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 6s67ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 6s133ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 6s200ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 6s267ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 6s333ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 6s400ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 6s467ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 6s533ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 6s600ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 6s667ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 6s733ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 6s800ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 6s867ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 6s933ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 7s]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 7s67ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 7s133ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 7s200ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 7s267ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 7s333ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 7s400ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 7s467ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 7s533ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 7s600ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 7s667ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 7s733ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 7s800ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 7s867ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 7s933ms]]
+[[File:Smooth_morph_transition_202604160104.mp4|frame at 8s]]
